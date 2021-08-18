@@ -90,3 +90,9 @@ _結果_
 日めくり数え番号 : 1.1.1
 現在の C++ : C++17
 ```
+
+### RubyGems (0.0.4.1)
+
+```markdown
+・ Windows or Linux or Macでシェルの起動をわけました。
+```
