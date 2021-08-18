@@ -9,7 +9,7 @@ gem install rice -v 3.0.0
 himekuri2 (v0.0.4 ~)
 
 ```markdown
-gem install himekuri2
+gem install rice
 ```
 
 _0.0.1_
