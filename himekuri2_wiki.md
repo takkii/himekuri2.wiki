@@ -1,7 +1,15 @@
 ※ rubygems/riceを先に入れなければhimekuri2は入りません。
 
+himekuri2 (~ v0.0.3)
+
 ```markdown
 gem install rice -v 3.0.0
+```
+
+himekuri2 (v0.0.4 ~)
+
+```markdown
+gem install himekuri2
 ```
 
 _0.0.1_
