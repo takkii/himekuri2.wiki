@@ -114,3 +114,13 @@ _結果_
 ### RubyGems (v0.0.4.3 ~)
 
 [himekuri2_win](https://github.com/takkii/himekuri2_win/tree/main)でビルドした.exeをWindows環境で実行するようにしました。
+
+### windows env
+
+```markdown
+時刻を表示 : 2021年8月20日 : 11時31分38秒 : 金曜日
+来年の1月1日まであと : 134 日です
+令和3年8月20日 : R03.8.20
+日めくり数え番号 : 1.1.1
+現在の C++ : C++98
+```
