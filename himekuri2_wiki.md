@@ -110,3 +110,7 @@ _結果_
 ```markdown
 ・ プロジェクト外で実行するとロードエラーになるのに、対処しました。
 ```
+
+### RubyGems (v0.0.4.3 ~)
+
+[himekuri2_win](https://github.com/takkii/himekuri2_win/tree/main)でビルドした.exeをWindows環境で実行するようにしました。
