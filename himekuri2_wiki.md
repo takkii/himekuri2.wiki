@@ -135,6 +135,8 @@ _結果_
 現在の C++ : C++20
 ```
 
+#### himekuri -v | himekuri version
+
 ```markdown
 himekuri2 version : 0.0.4.4.1
 ```
