@@ -125,7 +125,7 @@ _結果_
 現在の C++ : C++98
 ```
 
-### himekuri (v0.0.4.4)
+### himekuri (v0.0.4.4 ~)
 
 ```markdown
 時刻を表示 : 2021年8月21日 : 10時34分48秒 : 土曜日
@@ -135,7 +135,7 @@ _結果_
 現在の C++ : C++20
 ```
 
-#### himekuri -v | himekuri version
+#### himekuri -v | himekuri version (v0.0.4.4.1 ~)
 
 ```markdown
 himekuri2 version : 0.0.4.4.1
